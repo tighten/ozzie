@@ -1,22 +1,17 @@
-*.log
+# Rust
+/target
+
+# Node and Vite
 /node_modules
-/public/hot
+/.vite
+
+# Vite build output and dev server hot file
 /public/build
-/public/storage
-/public/js
-/public/css
-/public/mix-manifest.json
-/storage/*.key
-/storage/pail
-/vendor
-/.idea
-/.nova
-/.vscode
-npm-debug.log
-yarn-error.log
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
 .env
-auth.json
-/.phpunit.cache
-/.phpunit.result.cache
-.php_cs.cache
-projects.json
+/.cargo/config.local.toml
